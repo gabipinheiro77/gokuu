@@ -1,0 +1,116 @@
+{
+  "config": {
+    "appName": "Receitas De Casa",
+    "theme": {
+      "primaryColor": "#b01149",
+      "navbarColor": "#F97316",
+      "backgroundColor": "#000000",
+      "textColor": "#FFFFFF",
+      "accentColor": "#FFA500"
+    },
+    "login": {
+      "logo": "",
+      "backgroundImage": "",
+      "backgroundColor": "#ee117c",
+      "welcomeText": "Bem-vindo ao App",
+      "buttonText": "Entrar",
+      "buttonBackgroundColor": "#FFFFFF",
+      "buttonTextColor": "#F97316",
+      "buttonBorderColor": "#FFFFFF"
+    },
+    "dashboard": {
+      "logo": "",
+      "headerTitle": "Receitas De Casa",
+      "headerSubtitle": "As melhores receitas saudáveis sem abrir mão do sabor — Sem Glúten, Sem Açúcar e Sem Lactose 🏆",
+      "banners": [
+        {
+          "id": "1",
+          "image": "",
+          "title": "Novas receitas saudáveis",
+          "subtitle": "atualizadas todos os dias!"
+        }
+      ],
+      "description": "São dezenas de opções fáceis, rápidas e testadas, que transformam qualquer refeição em um momento de prazer saudável."
+    },
+    "navbar": {
+      "items": [
+        {
+          "id": "home",
+          "label": "Início",
+          "icon": "Home",
+          "route": "/home"
+        },
+        {
+          "id": "products",
+          "label": "Produtos",
+          "icon": "ShoppingBag",
+          "route": "/products"
+        },
+        {
+          "id": "feed",
+          "label": "Feed",
+          "icon": "MessageSquare",
+          "route": "/feed"
+        },
+        {
+          "id": "profile",
+          "label": "Perfil",
+          "icon": "User",
+          "route": "/profile"
+        }
+      ],
+      "backgroundColor": "#000000",
+      "activeColor": "#F97316"
+    },
+    "notifications": [
+      {
+        "id": "1",
+        "title": "Nova receita disponível!",
+        "description": "Tem uma delícia saudável esperando por você.",
+        "isNew": true
+      }
+    ],
+    "products": [
+      {
+        "id": "1",
+        "title": "Bolos Saudáveis",
+        "subtitle": "10 conteúdos",
+        "image": "",
+        "contentCount": "10"
+      },
+      {
+        "id": "2",
+        "title": "Pães Sem Glúten",
+        "subtitle": "10 conteúdos",
+        "image": "",
+        "contentCount": "10"
+      },
+      {
+        "id": "3",
+        "title": "Doces Zero Açúcar",
+        "subtitle": "10 conteúdos",
+        "image": "",
+        "contentCount": "10"
+      }
+    ],
+    "feed": [
+      {
+        "id": "1",
+        "icon": "🌱",
+        "title": "Por que evitar glúten, açúcar e lactose pode transformar sua saúde?",
+        "content": "Muitos sintomas que parecem \"normais\" — como inchaço, cansaço, azia ou até aquela fome exagerada — podem estar ligados a ingredientes que consumimos todos os dias.",
+        "expandable": true
+      }
+    ],
+    "upsells": [
+      {
+        "id": "1",
+        "name": "Curso Avançado de Receitas",
+        "price": "R$ 197,00",
+        "image": "",
+        "description": "Aprenda técnicas profissionais de culinária saudável"
+      }
+    ]
+  },
+  "timestamp": "2025-10-25T21:08:05.237Z"
+}
